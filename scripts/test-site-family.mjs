@@ -51,6 +51,7 @@ test('the family stylesheet frames phones the way home.css frames windows', () =
 
 const APP_PAGES = [
   { slug: 'imago', page: 'imago' },
+  { slug: 'harmonia', page: 'harmonia' },
   { slug: 'link', page: 'mobile' },
   { slug: 'reader', page: 'mobile' },
   { slug: 'presenter', page: 'mobile' },
@@ -92,7 +93,7 @@ test('front page presents the family', () => {
   const home = read('index.html');
   assert.match(home, /id="desktop"/);
   assert.match(home, /id="mobile"/);
-  for (const slug of ['nodus', 'imago', 'link', 'reader', 'presenter', 'drift', 'zotero-plugin']) {
+  for (const slug of ['nodus', 'imago', 'harmonia', 'link', 'reader', 'presenter', 'drift', 'zotero-plugin']) {
     assert.ok(home.includes(`href="${slug}/"`), `the front page links to /${slug}/`);
   }
   assert.match(home, /"@type": "WebSite"/);
@@ -102,11 +103,11 @@ test('front page presents the family', () => {
 test('the header and the footers lead to every app', () => {
   const header = read('site-header.js');
   const destinations = [...header.matchAll(/\{ id: '([a-z]+)', label: '([^']+)'/g)].map((match) => match[1]);
-  assert.deepEqual(destinations.slice(0, 3), ['nodus', 'imago', 'mobile']);
+  assert.deepEqual(destinations.slice(0, 4), ['nodus', 'imago', 'harmonia', 'mobile']);
   assert.match(header, /href: \(base\) => `\$\{base\}#mobile`/);
   const footers = [read('site-footer.js'), read('index.html'), read('nodus/index.html')];
   for (const footer of footers) {
-    for (const slug of ['nodus', 'imago', 'link', 'reader', 'presenter', 'drift', 'zotero-plugin']) {
+    for (const slug of ['nodus', 'imago', 'harmonia', 'link', 'reader', 'presenter', 'drift', 'zotero-plugin']) {
       assert.match(footer, new RegExp(`href="(?:\\$\\{base\\}|\\.\\./)?${slug}/">Nodus `), `footer links to ${slug}`);
     }
   }
@@ -114,7 +115,7 @@ test('the header and the footers lead to every app', () => {
 
 test('the sitemap lists the front page, Nodus Research and every app page', () => {
   const sitemap = read('sitemap.xml');
-  for (const url of ['/', '/nodus/', '/imago/', '/link/', '/reader/', '/presenter/', '/drift/', '/zotero-plugin/']) {
+  for (const url of ['/', '/nodus/', '/imago/', '/harmonia/', '/link/', '/reader/', '/presenter/', '/drift/', '/zotero-plugin/']) {
     assert.ok(sitemap.includes(`<loc>https://nodusresearch.com${url}</loc>`), `sitemap lists ${url}`);
   }
 });
@@ -151,6 +152,9 @@ test('the front page offers desktop, mobile and plugin downloads, each in its ow
   for (const asset of ['Nodus-Imago-mac-arm64.dmg', 'Nodus-Imago-mac-x64.dmg', 'Nodus-Imago-win-x64.exe', 'Nodus-Imago-linux-x86_64.AppImage', 'Nodus-Imago-linux-amd64.deb', 'Nodus-Imago-linux-x86_64.rpm']) {
     assert.match(home, new RegExp(`data-repo="jorgepb96/nodus-imago" data-asset="${asset.replaceAll('.', '\\.')}"`), `the desktop dialog offers ${asset}`);
   }
+  for (const asset of ['Nodus-Harmonia-mac-arm64.dmg', 'Nodus-Harmonia-mac-x64.dmg', 'Nodus-Harmonia-win-x64.exe', 'Nodus-Harmonia-linux-x86_64.AppImage', 'Nodus-Harmonia-linux-amd64.deb', 'Nodus-Harmonia-linux-x86_64.rpm']) {
+    assert.match(home, new RegExp(`data-repo="jorgepb96/nodus-harmonia" data-asset="${asset.replaceAll('.', '\\.')}"`), `the desktop dialog offers ${asset}`);
+  }
   for (const href of ['https://apps.apple.com/us/app/nodus-presenter/id6818107823', 'https://testflight.apple.com/join/SjCk8AZ1', 'https://testflight.apple.com/join/kAXnsjJS', 'nodus-zotero.xpi', 'chromewebstore.google.com']) {
     assert.ok(home.includes(href), `a dialog links to ${href}`);
   }
@@ -164,7 +168,7 @@ test('site.js opens named dialogs and only lets the header chip use the default 
   assert.match(site, /data-repo/);
 });
 
-const PAGE_GLYPHS = { 'index.html': 'n', 'imago/index.html': 'i', 'link/index.html': 'l', 'reader/index.html': 'r', 'presenter/index.html': 'p', 'drift/index.html': 'd', 'zotero-plugin/index.html': 'z' };
+const PAGE_GLYPHS = { 'index.html': 'n', 'imago/index.html': 'i', 'harmonia/index.html': 'h', 'link/index.html': 'l', 'reader/index.html': 'r', 'presenter/index.html': 'p', 'drift/index.html': 'd', 'zotero-plugin/index.html': 'z' };
 
 function loadGlyphs() {
   const source = read('assets/js/organism.js');
@@ -176,7 +180,7 @@ function loadGlyphs() {
 
 test('every app letter is drawn in the logo language, inside the area the N uses', () => {
   const { glyphPoints, GLYPHS } = loadGlyphs();
-  assert.deepEqual(Object.keys(GLYPHS).sort(), ['d', 'i', 'l', 'n', 'p', 'r', 'z']);
+  assert.deepEqual(Object.keys(GLYPHS).sort(), ['d', 'h', 'i', 'l', 'n', 'p', 'r', 'z']);
   for (const name of Object.keys(GLYPHS)) {
     const points = glyphPoints(900, name);
     assert.ok(points.length > 600, `${name} has enough points to read as a letter`);
@@ -202,7 +206,7 @@ test('each family page opens with its own letter', () => {
 test('each launcher icon leads to its app', () => {
   const home = read('index.html');
   const icons = home.slice(home.indexOf('<div class="launchers">'), home.indexOf('<p class="meta">'));
-  for (const [slug, page] of [['research', 'nodus/'], ['imago', 'imago/'], ['link', 'link/'], ['reader', 'reader/'], ['presenter', 'presenter/'], ['drift', 'drift/']]) {
+  for (const [slug, page] of [['research', 'nodus/'], ['imago', 'imago/'], ['harmonia', 'harmonia/'], ['link', 'link/'], ['reader', 'reader/'], ['presenter', 'presenter/'], ['drift', 'drift/']]) {
     assert.match(icons, new RegExp(`<a class="icon-link" href="${page}"><img class="app-icon" src="assets/family/icons/${slug}\\.webp`), `the ${slug} icon links to /${page}`);
   }
   assert.match(icons, /<a class="icon-link" href="zotero-plugin\/" aria-label="Nodus for Zotero">/);

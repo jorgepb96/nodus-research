@@ -12,6 +12,7 @@ export const STATIC_PAGES = [
   { file: 'index.html', url: '/', sources: ['site/index.html', 'package.json', 'scripts/build-site-metadata.mjs'] },
   { file: 'nodus/index.html', url: '/nodus/', sources: ['site/nodus/index.html', 'package.json', 'scripts/build-site-metadata.mjs'] },
   { file: 'imago/index.html', url: '/imago/', sources: ['site/imago/index.html'] },
+  { file: 'harmonia/index.html', url: '/harmonia/', sources: ['site/harmonia/index.html'] },
   { file: 'link/index.html', url: '/link/', sources: ['site/link/index.html'] },
   { file: 'reader/index.html', url: '/reader/', sources: ['site/reader/index.html'] },
   { file: 'presenter/index.html', url: '/presenter/', sources: ['site/presenter/index.html'] },
