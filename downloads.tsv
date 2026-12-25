@@ -1,5 +1,5 @@
 # Nodus release asset downloads, one row per uploaded file.
-# taken	2026-12-24T23:09:40.594Z
+# taken	2026-12-25T11:05:45.859Z
 tag	published	asset	downloads
 v5.22.0	2026-12-08T22:53:03Z	Nodus-Support-Runtime-linux-x64.zip	4
 v5.22.0	2026-12-08T22:53:03Z	Nodus-Support-Runtime-win32-x64.zip	11
@@ -12,7 +12,7 @@ v5.22.0	2026-12-08T22:53:03Z	Nodus-Support-mac-x64.zip	10
 v5.22.0	2026-12-08T22:53:03Z	Nodus-Support-win-x64-portable.exe	11
 v5.22.0	2026-12-08T22:53:03Z	Nodus-Support-win-x64.exe	12
 v5.22.0	2026-12-08T22:53:03Z	Nodus-Support-x86-64.AppImage	11
-v5.22.0	2026-12-08T22:53:03Z	Nodus-linux-amd64.deb	16
+v5.22.0	2026-12-08T22:53:03Z	Nodus-linux-amd64.deb	17
 v5.22.0	2026-12-08T22:53:03Z	Nodus-linux-x86_64.AppImage	43
 v5.22.0	2026-12-08T22:53:03Z	Nodus-linux-x86_64.rpm	38
 v5.22.0	2026-12-08T22:53:03Z	Nodus-mac-arm64.dmg	41
@@ -28,14 +28,14 @@ v5.22.0	2026-12-08T22:53:03Z	Nodus-win-x64.exe.blockmap	17
 v5.22.0	2026-12-08T22:53:03Z	Nodus-x86_64.AppImage	13
 v5.22.0	2026-12-08T22:53:03Z	Nodus-x86_64.AppImage.zsync	42
 v5.22.0	2026-12-08T22:53:03Z	latest-linux.yml	40
-v5.22.0	2026-12-08T22:53:03Z	latest-mac.yml	302
-v5.22.0	2026-12-08T22:53:03Z	latest.yml	176
+v5.22.0	2026-12-08T22:53:03Z	latest-mac.yml	310
+v5.22.0	2026-12-08T22:53:03Z	latest.yml	179
 v5.22.0	2026-12-08T22:53:03Z	nodus-support-app-darwin-arm64.json	4
 v5.22.0	2026-12-08T22:53:03Z	nodus-support-app-darwin-x64.json	4
 v5.22.0	2026-12-08T22:53:03Z	nodus-support-app-linux-x64.json	4
 v5.22.0	2026-12-08T22:53:03Z	nodus-support-app-win32-x64.json	6
 v5.22.0	2026-12-08T22:53:03Z	nodus-zotero.xpi	51
-v5.22.0	2026-12-08T22:53:03Z	updates.json	735
+v5.22.0	2026-12-08T22:53:03Z	updates.json	746
 zotero-v5.21.0.17	2026-12-06T01:47:51Z	nodus-zotero.xpi	27
 zotero-v5.21.0.17	2026-12-06T01:47:51Z	updates.json	5
 zotero-v5.21.0.16	2026-12-05T17:45:35Z	nodus-zotero.xpi	7
@@ -52,8 +52,8 @@ zotero-v5.21.0.11	2026-12-05T16:04:51Z	nodus-zotero.xpi	4
 zotero-v5.21.0.11	2026-12-05T16:04:51Z	updates.json	3
 zotero-v5.21.0.10	2026-12-05T15:18:41Z	nodus-zotero.xpi	7
 zotero-v5.21.0.10	2026-12-05T15:18:41Z	updates.json	3
-zotero-v5.21.0.9	2026-12-05T00:25:21Z	nodus-zotero.xpi	52
-zotero-v5.21.0.9	2026-12-05T00:25:21Z	updates.json	43
+zotero-v5.21.0.9	2026-12-05T00:25:21Z	nodus-zotero.xpi	54
+zotero-v5.21.0.9	2026-12-05T00:25:21Z	updates.json	45
 zotero-v5.21.0.8	2026-12-04T22:30:54Z	nodus-zotero.xpi	6
 zotero-v5.21.0.8	2026-12-04T22:30:54Z	updates.json	4
 zotero-v5.21.0.7	2026-12-04T18:10:19Z	nodus-zotero.xpi	3
