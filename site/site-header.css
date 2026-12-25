@@ -229,6 +229,12 @@ they agree.
   .nav .links > a.link { padding: 8px 10px; font-size: 13.5px; }
 }
 
+/* Ten destinations and three buttons in one row: on a laptop they close ranks before the menu folds. */
+.nav .links .btn { white-space: nowrap; }
+@media (min-width: 1321px) and (max-width: 1560px) {
+  .nav .links > a.link { padding-left: 8px; padding-right: 8px; font-size: 13.5px; }
+  .nav .links .download-word { display: none; }
+}
 @media (max-width: 1320px) {
   .nav-toggle { display: block; }
   .nav .links {

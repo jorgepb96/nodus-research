@@ -30,6 +30,7 @@ Hosts opt in with a placeholder element:
         <h3>Family</h3>
         <a href="${base}nodus/">Nodus Research</a>
         <a href="${base}imago/">Nodus Imago</a>
+        <a href="${base}harmonia/">Nodus Harmonia</a>
         <a href="${base}link/">Nodus Link</a>
         <a href="${base}reader/">Nodus Reader</a>
         <a href="${base}presenter/">Nodus Presenter</a>

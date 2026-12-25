@@ -100,6 +100,7 @@ test('the shared component owns every control visible in the header', () => {
     [
       'nodus:Nodus',
       'imago:Imago',
+      'harmonia:Harmonia',
       'mobile:Mobile',
       'bookmarks:Bookmarks',
       'wiki:Wiki',
@@ -109,7 +110,7 @@ test('the shared component owns every control visible in the header', () => {
       'models:Models',
       'contribute:Support',
     ],
-    'the header reads Nodus, Imago, Mobile, Wiki, Blog, Atlas, FAQ, Models, Support; the logo is the way home',
+    'the header reads Nodus, Imago, Harmonia, Mobile, Wiki, Blog, Atlas, FAQ, Models, Support; the logo is the way home',
   );
 });
 
