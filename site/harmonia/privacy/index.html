@@ -1,0 +1,116 @@
+<!--
+SPDX-FileCopyrightText: 2026 Jorge Pérez Burgueño and Nodus contributors
+SPDX-License-Identifier: AGPL-3.0-only
+-->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Nodus Harmonia Privacy | Nodus Research</title>
+<meta name="description" content="How Nodus Harmonia keeps your piano progress, performances and settings on your own devices."/>
+<meta name="robots" content="noindex, follow, noarchive"/>
+<meta property="og:title" content="Nodus Harmonia Privacy | Nodus Research"/>
+<meta property="og:description" content="No accounts, advertising, analytics or tracking. Read what Nodus Harmonia stores on your device and when it uses the network."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://nodusresearch.com/harmonia/privacy/"/>
+<meta property="og:site_name" content="Nodus Research"/>
+<meta property="og:locale" content="en_GB"/>
+<meta property="og:image" content="https://nodusresearch.com/favicon.png"/>
+<link rel="canonical" href="https://nodusresearch.com/harmonia/privacy/"/>
+<link rel="icon" href="../../favicon.ico" sizes="any"/>
+<link rel="icon" type="image/png" href="../../favicon.png" sizes="512x512"/>
+<link rel="icon" type="image/svg+xml" href="../../assets/nodus-logo.svg"/>
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png"/>
+<link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/inter-latin.woff2" crossorigin/>
+<link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/fraunces-latin.woff2" crossorigin/>
+<link rel="stylesheet" href="../../assets/css/nodus.css?v=20261225a"/>
+<link rel="stylesheet" href="../../assets/css/guide.css?v=20260823a"/>
+<link rel="stylesheet" href="../../assets/css/legal.css?v=20260831"/>
+</head>
+<body class="legal-page">
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div data-nodus-site-header data-base="../../"></div>
+<script defer src="../../site-header.js?v=20261225a"></script>
+
+<main id="main">
+<header class="page-hero guide-hero"><div class="wrap"><div class="scrim" style="max-width:850px">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../">Nodus Research</a><span class="sep" aria-hidden="true">/</span><a href="../../privacy/">Privacy</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">Nodus Harmonia</span></nav>
+<h1 class="display">Nodus Harmonia privacy</h1>
+<p class="lead">Nodus Harmonia is a free, open-source app for learning piano, maintained by Jorge Pérez Burgueño as part of Nodus Research. It has no accounts, advertising, analytics, tracking or telemetry, and what you play stays on your devices.</p>
+<p>Nodus Research does not receive your progress, your recordings, your scores or your activity, and does not sell or share personal information.</p>
+<p class="meta">Effective date: 29 December 2026. Applies to Nodus Harmonia for iPhone and iPad, for macOS, Windows and Linux, and to its browser edition. Where they differ, this policy says so.</p>
+</div></div></header>
+
+<section><div class="wrap"><div class="section-head"><h2 class="title">What is stored on your device</h2></div><div class="guide-body prose">
+<p>Harmonia keeps the following in its own storage on your device:</p>
+<ul>
+<li>Your profiles, with the name and picture you choose for each one.</li>
+<li>Your progress: lessons, exercises, results, practice time, streaks, favorites, collections and notes.</li>
+<li>Your settings, and the scores you import.</li>
+<li>Performances, so that you can hear yourself: which keys were played, when and how hard. They never contain sound.</li>
+</ul>
+<p>None of this is sent to Nodus Research. Device or computer backups may include it, according to your own backup settings.</p>
+</div></div></section>
+<section><div class="wrap"><div class="section-head"><h2 class="title">Piano, microphone and other permissions</h2></div><div class="guide-body prose">
+<ul>
+<li><strong>MIDI and Bluetooth:</strong> used to receive the notes from your digital piano. On iPhone and iPad, Bluetooth is requested only when you look for a Bluetooth piano.</li>
+<li><strong>Microphone:</strong> optional, to follow a piano that has no connection. Sound is analyzed on the device as you play. It is not recorded, stored or sent.</li>
+<li><strong>Local network:</strong> on iPhone and iPad, used to find and reach the computer you link with. See the next section.</li>
+</ul>
+<p>Harmonia does not request access to your location, contacts, calendar, photo library or health data. You can manage permissions in your system settings.</p>
+</div></div></section>
+<section><div class="wrap"><div class="section-head"><h2 class="title">Sync between your devices</h2></div><div class="guide-body prose">
+<p>Sync is off until you link an iPhone or iPad with a computer by confirming a code. From then on, the two devices look for each other on your local network and exchange profiles, progress and other learning data directly. The exchange is encrypted and does not pass through any Nodus Research server.</p>
+<p>The key created when you link is kept in the Keychain on iPhone and iPad, and on your computer. Keys for AI providers are never synced. You can forget a linked device in Settings.</p>
+</div></div></section>
+<section><div class="wrap"><div class="section-head"><h2 class="title">When the app connects to the internet</h2></div><div class="guide-body prose">
+<p>Lessons, scores, spoken explanations and piano sounds come inside the app.</p>
+<p><strong>On iPhone and iPad,</strong> Harmonia itself makes no internet requests. AI features, the printed score reader, update checks and announcements belong to the desktop app.</p>
+<p><strong>On the desktop,</strong> Harmonia connects in these cases:</p>
+<ul>
+<li><strong>Updates:</strong> it checks the versions published on GitHub. You can turn this off in Settings.</li>
+<li><strong>Announcements:</strong> it downloads a public file from GitHub shortly after opening and every four hours, without sending an identifier. You can turn this off in Settings.</li>
+<li><strong>Printed score reader:</strong> if you ask for it, a component is downloaded once from GitHub. Your PDFs and photos are then read on your computer.</li>
+<li><strong>Artificial intelligence:</strong> it is off until you allow it. Your request, and in the Tutor your levels and results, go to the provider you choose, under that provider’s own policy. If you use a model that runs on your computer, they stay there. Provider keys are stored encrypted and are not included in Harmonia backups.</li>
+</ul>
+<p>GitHub and AI providers receive your IP address when the app connects to them, as with any internet service. The browser edition is loaded from a web server, which receives your IP address too; your learning data stays in that browser.</p>
+</div></div></section>
+<section><div class="wrap"><div class="section-head"><h2 class="title">Sharing, backups and links</h2></div><div class="guide-body prose">
+<p>A file leaves Harmonia only when you export or share it, for example a backup or a score. You choose where it goes, and the app or service you choose then handles it under its own terms. Harmonia backups contain your learning data, so keep them somewhere private.</p>
+<p>Links to websites, donations and social networks open in your browser only when you select them, and are subject to those websites’ policies.</p>
+</div></div></section>
+<section><div class="wrap"><div class="section-head"><h2 class="title">Keeping and deleting data</h2></div><div class="guide-body prose">
+<p>Your data stays on your device until you delete it. You can remove profiles, imported scores and performances in the app, and reset your progress in Settings. Deleting the app from an iPhone or iPad removes its storage; Keychain items may remain until the system clears them. On a computer, uninstalling the app may leave its data folder, which you can delete. In the browser edition, clearing the site’s data deletes everything.</p>
+<p>Deleting data on one device does not necessarily delete the copy on a linked device or in a backup you saved. Because Nodus Research does not hold your data, it cannot see, recover or delete it for you.</p>
+</div></div></section>
+<section><div class="wrap"><div class="section-head"><h2 class="title">Apple distribution, diagnostics and support</h2></div><div class="guide-body prose">
+<p>Apple handles App Store and TestFlight distribution and system diagnostics under its own policies. During TestFlight testing, Apple may share crash reports, testing information and feedback you submit with the developer. They are used only to fix and improve the app. Harmonia does not include a separate analytics or crash-reporting SDK.</p>
+<p>If you contact support, the information you choose to send is handled by the email or support service you use. Do not include personal information in a public issue.</p>
+</div></div></section>
+<section><div class="wrap"><div class="section-head"><h2 class="title">Children</h2></div><div class="guide-body prose">
+<p>People of any age can learn with Harmonia. It does not ask for an age, an email address or an account, and does not send learning data to the developer. A profile name does not need to be a real name. We recommend that an adult manage device linking, AI features and external links for a child.</p>
+</div></div></section>
+<section><div class="wrap"><div class="section-head"><h2 class="title">Contact, rights and changes</h2></div><div class="guide-body prose">
+<p>For privacy questions, or to exercise your data protection rights over messages or feedback you have sent, contact <a href="mailto:contact@nodusresearch.com">contact@nodusresearch.com</a>. You may also contact the <a href="https://www.aepd.es/" target="_blank" rel="noopener">Spanish Data Protection Agency (AEPD)</a>. For product support, use the <a href="https://github.com/jorgepb96/nodus-harmonia/issues">Nodus Harmonia issue tracker</a>.</p>
+<p>Changes to this policy will be published here with an updated date. A summary <a href="https://github.com/jorgepb96/nodus-harmonia/blob/main/PRIVACY.md">in Spanish and English</a> is kept with the source code.</p>
+</div></div></section>
+<section><div class="wrap"><div class="guide-body prose"><p><strong>Related notices:</strong> <a href="../../privacy/">website privacy</a> and <a href="../../cookies/">cookies and local storage</a> apply when you visit this website.</p></div></div></section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand"><a class="logo" href="../../"><img src="../../assets/nodus-logo.svg" alt=""/> Nodus Research</a><p>A personal, independent open-source project. Nodus is its local-first desktop application.</p></div>
+      <div class="foot-col"><h3>Research</h3><a href="../../research/">Academic research</a><a href="../../zotero/">Nodus and Zotero</a><a href="../../apps/">Nodus Apps</a></div>
+      <div class="foot-col"><h3>Learn</h3><a href="../../wiki/">Wiki</a><a href="../../blog/">Blog</a><a href="../../faq/">FAQ</a></div>
+      <div class="foot-col"><h3>Project</h3><a href="../../about/">About</a><a href="../../legal/">Legal notice</a><a href="../../privacy/">Website privacy</a><a href="../../cookies/">Cookies</a><a href="https://github.com/jorgepb96/nodus" target="_blank" rel="noopener">GitHub</a></div>
+    </div>
+    <div class="foot-base"><span>© 2026 Jorge Pérez Burgueño and Nodus contributors.</span><a href="../../privacy/">Website privacy</a><a href="../../cookies/">Cookies</a><a href="https://nodusresearch.com/harmonia/privacy/">Harmonia privacy</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
